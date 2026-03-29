@@ -1,0 +1,85 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "github": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "environment": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "REPLACE_WITH_YOUR_GITHUB_TOKEN"
+      },
+      "enabled": false
+    },
+    "playwright": {
+      "type": "local",
+      "command": [
+        "npx",
+        "@playwright/mcp@latest"
+      ],
+      "enabled": false
+    },
+    "firecrawl": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "environment": {
+        "FIRECRAWL_API_KEY": "REPLACE_WITH_YOUR_FIRECRAWL_API_KEY"
+      },
+      "enabled": false
+    },
+    "context7": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "environment": {
+        "CONTEXT7_API_KEY": "REPLACE_WITH_YOUR_CONTEXT7_API_KEY"
+      },
+      "enabled": false
+    },
+    "filesystem": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/benki",
+        "/home/benki/Documents/Obsidian Vault",
+        "/home/benki/Obsidian/dsa_prep",
+        "/home/benki/Obsidian/LifeOS",
+        "/home/benki/Obsidian/Programming"
+      ],
+      "enabled": false
+    },
+    "obsidian": {
+      "type": "local",
+      "command": [
+        "npx",
+        "-y",
+        "mcp-obsidian",
+        "/home/benki/Documents/Obsidian Vault"
+      ],
+      "environment": {
+        "OBSIDIAN_API_KEY": "REPLACE_WITH_YOUR_OBSIDIAN_API_KEY",
+        "OBSIDIAN_VAULT_PATH": "/home/benki/Documents/Obsidian Vault"
+      },
+      "enabled": false
+    }
+  },
+  "permission": {
+    "read": {
+      "~/.config/opencode/get-shit-done/*": "allow"
+    },
+    "external_directory": {
+      "~/.config/opencode/get-shit-done/*": "allow"
+    }
+  }
+}
